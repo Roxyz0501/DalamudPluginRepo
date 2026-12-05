@@ -137,7 +137,7 @@
     "Author": "Roxyz0501",
     "Name": "Allagan Local",
     "InternalName": "AllaganLocalPlugin",
-    "AssemblyVersion": "1.3.0.10",
+    "AssemblyVersion": "1.3.0.11",
     "Description": "Requires Allagan Tools for inventory/gil; AllaganMarket for sales; Gil Ledger (MarketLedger) for purchases. Source plugins must record data. Settings show installed/running status. Includes purchase totals and character filters, CSV exports with saved column presets, and seven interface languages. Starts the local website when loaded; open from settings or /allaganlocal.",
     "Punchline": "Local inventory, gil and market history dashboard",
     "Tags": [
@@ -151,13 +151,13 @@
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/Roxyz0501/AllaganLocal",
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/AllaganLocal/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/AllaganLocal/releases/download/v1.3.0.10/AllaganLocalPlugin-1.3.0.10.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/AllaganLocal/releases/download/v1.3.0.10/AllaganLocalPlugin-1.3.0.10.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/AllaganLocal/releases/download/v1.3.0.10/AllaganLocalPlugin-1.3.0.10.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/AllaganLocal/releases/download/v1.3.0.11/AllaganLocalPlugin-1.3.0.11.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/AllaganLocal/releases/download/v1.3.0.11/AllaganLocalPlugin-1.3.0.11.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/AllaganLocal/releases/download/v1.3.0.11/AllaganLocalPlugin-1.3.0.11.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796430136,
-    "Changelog": "個数・価格推移の取得を軽量化し、期間選択と保管先の内訳を改善しました。"
+    "LastUpdate": 1796431351,
+    "Changelog": "増減0の記録の表示を切り替えられるようになりました。"
   },
   {
     "Author": "Roxyz0501",
