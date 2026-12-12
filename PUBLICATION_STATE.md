@@ -1,3 +1,10 @@
+## 2026-12-12 — Character Archive 1.9.0.1
+
+- [Release](https://github.com/Roxyz0501/CharacterArchive/releases/tag/v1.9.0.1) and [ZIP](https://github.com/Roxyz0501/CharacterArchive/releases/download/v1.9.0.1/CharacterArchive-1.9.0.1.zip). Source/tag `cda6ede2b155d60c19ddd551644061c85c81eda2`. Four files, 122,919 bytes, SHA-256 `48EFC1DC1BC5650D9C06AEFC0DC7B8EA0BDA73443889F7D930AF3D9D689F9F6C`.
+- Public repository, icon (PNG) and ZIP returned HTTP 200; the anonymous download matched the packaged ZIP. Shared repo.json commit `39c94989bb6da39dea5578900992d62c6487c547` updated only CharacterArchive, preserving 18 other entries. Verified both URLs and version on GitHub main, pinned raw and normal raw main after a cache delay.
+- [Measurements](https://github.com/Roxyz0501/CharacterArchive/blob/v1.9.0.1/PERFORMANCE_1.9.0.1.md): .NET 10 Release, 64 synthetic characters × 42 jobs, median of five warmed batches. Refreshing a list snapshot after one change: 36.884 → 4.505 µs, 155,344 → 5,024 allocated bytes. Unchanged overview label formatting: 28,672 → 0 allocated bytes. CSV: 187,832 → 18,064 allocated bytes; output bytes identical.
+- Locked restore, Release rebuild (0 warnings/errors), core tests including 24 optimization checks and 112 offline catalogue checks passed. No shared source changes (six template/copy hashes and embedded UI blocks verified). Save format and durability unchanged. No installed plugin replacement, live game/FPS or physical disk measurements.
+
 ## 2026-12-12 — Keybound Pilot 1.0.17.10 performance update
 
 - [Public prerelease](https://github.com/Roxyz0501/KeyboundPilot/releases/tag/v1.0.17.10) and [ZIP](https://github.com/Roxyz0501/KeyboundPilot/releases/download/v1.0.17.10/KeyboundPilot-1.0.17.10.zip). Source and tag `5d6ed5648c0ddece84ec2998e7254bd0db6c6142`. Distribution index `f1fe07b6defef25b546d9fadbaa63723476ac867`. Confirmed only the KeyboundPilot entry changed after refreshing the conflicting blob.
