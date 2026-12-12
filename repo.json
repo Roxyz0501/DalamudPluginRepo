@@ -251,7 +251,7 @@
     "InternalName": "KuzushiBeacon",
     "Punchline": "PvPの対象選択・崩し・生存支援・戦績記録。",
     "Description": "旧Kuzushi Beacon。ジョブ連動/距離指定の最低HP・最寄り・味方選択、崩し/斬鉄剣、攻撃機会・生存・味方の表示と通知、K/D/A・キルログ・履歴・CSVを統合。個別オンオフ、ジャンル別タブ、通知音量と検証モード。/pvpsupporter で設定。内部ID・既存設定・旧コマンド維持。公開プレビュー：実ゲームでの検知・操作・負荷は未検証です。",
-    "AssemblyVersion": "1.1.0.18",
+    "AssemblyVersion": "1.1.0.19",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Roxyz0501/PvPSupporter",
@@ -264,14 +264,14 @@
     ],
     "LoadRequiredState": 0,
     "CanUnloadAsync": false,
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/PvPSupporter/releases/download/v1.1.0.18/KuzushiBeacon-1.1.0.18.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/PvPSupporter/releases/download/v1.1.0.18/KuzushiBeacon-1.1.0.18.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/PvPSupporter/releases/download/v1.1.0.18/KuzushiBeacon-1.1.0.18.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/PvPSupporter/releases/download/v1.1.0.19/KuzushiBeacon-1.1.0.19.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/PvPSupporter/releases/download/v1.1.0.19/KuzushiBeacon-1.1.0.19.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/PvPSupporter/releases/download/v1.1.0.19/KuzushiBeacon-1.1.0.19.zip",
     "RequiredPlugins": [],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1795401433,
-    "Changelog": "共通の「情報」タブに対応しました。外部プラグインの依存は0件のため、タブは非表示です。"
+    "LastUpdate": 1797043852,
+    "Changelog": "大人数戦での崩し・味方・集中対象の表示と攻撃候補の集計を軽くしました。現在対象の表示だけを使う場合は、ターゲットを外している間の周囲走査を休止します。"
   },
   {
     "Author": "Roxyz0501",
