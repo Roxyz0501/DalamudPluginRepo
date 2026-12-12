@@ -543,9 +543,9 @@
     "Author": "Roxyz0501",
     "Name": "Chat Veil",
     "InternalName": "ChatVeil",
-    "Punchline": "Read Dalamud and plugin chat in a separate, capture-excluded window.",
-    "Description": "Redirect identified Dalamud chat messages to a separate Windows log. Use /chatveil to toggle the log and /chatveil config for settings. Requires Windows 10 version 2004 or later in windowed or borderless mode. Some capture tools may ignore Windows exclusion.",
-    "AssemblyVersion": "1.0.0.0",
+    "Punchline": "Read Dalamud and plugin messages in an in-game log with color-coded sources.",
+    "Description": "Move identified Dalamud chat messages out of the game chat into a movable overlay. Filter by source and review up to 500 recent messages. Use /chatveil to toggle the log, /chatveil config for settings and /chatveil hide before using capture tools. Sources are inferred from available message metadata.",
+    "AssemblyVersion": "1.0.1.0",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 1,
     "LoadSync": true,
@@ -560,14 +560,14 @@
       "screenshot",
       "utility"
     ],
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/ChatVeil/releases/download/v1.0.0.0/ChatVeil-1.0.0.0.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/ChatVeil/releases/download/v1.0.0.0/ChatVeil-1.0.0.0.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/ChatVeil/releases/download/v1.0.0.0/ChatVeil-1.0.0.0.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/ChatVeil/releases/download/v1.0.1.0/ChatVeil-1.0.1.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/ChatVeil/releases/download/v1.0.1.0/ChatVeil-1.0.1.0.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/ChatVeil/releases/download/v1.0.1.0/ChatVeil-1.0.1.0.zip",
     "RequiredPlugins": [],
     "CreatedAt": 1797061160,
-    "LastUpdate": 1797061160,
+    "LastUpdate": 1797062048,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Dalamudやプラグインの通知を専用の別窓に移し、通常チャットでの重複表示を防ぎます。/chatveil で開閉し、/chatveil config で表示を設定できます。Windowsのキャプチャ除外に対応し、/chatveil hide で撮影前に隠せます。"
+    "Changelog": "ゲーム内のログに発言元を色分けして表示します。「発言元」で絞り込み、「最新へ」で新着の追従を再開できます。ゲーム内の撮影要求を検知すると一時的に非表示にします。外部ツールで撮影する場合は /chatveil hide で隠してください。"
   }
 ]
