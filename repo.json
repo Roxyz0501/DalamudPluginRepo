@@ -462,7 +462,7 @@
     "Author": "Roxyz0501",
     "Name": "RoxyzsPortal",
     "InternalName": "RoxyzsPortal",
-    "AssemblyVersion": "1.1.0.2",
+    "AssemblyVersion": "1.1.0.3",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Roxyz0501/RoxyzsPortal",
@@ -474,13 +474,13 @@
       "catalog",
       "plugins"
     ],
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/RoxyzsPortal/releases/download/v1.1.0.2/RoxyzsPortal-1.1.0.2.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/RoxyzsPortal/releases/download/v1.1.0.2/RoxyzsPortal-1.1.0.2.zip",
-    "LastUpdate": 1795401387,
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/RoxyzsPortal/releases/download/v1.1.0.3/RoxyzsPortal-1.1.0.3.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/RoxyzsPortal/releases/download/v1.1.0.3/RoxyzsPortal-1.1.0.3.zip",
+    "LastUpdate": 1797043696,
     "CreatedAt": 1795314889,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "共通の依存情報タブに対応しました。RoxyzsPortalは単独で利用できるため、情報タブは表示されません。"
+    "Changelog": "一覧の取得・再表示・スクロールの負荷を軽減しました。同じアイコンを同時に読み込むと一部が表示されないことがある問題を修正しました。"
   },
   {
     "Author": "Roxyz0501",
