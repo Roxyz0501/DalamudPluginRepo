@@ -507,5 +507,33 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "Changelog": "名簿の差分確認、複数所属時の通知の集約、確認履歴の表示とページ切り替えを軽量化しました。"
+  },
+  {
+    "Author": "Roxyz0501",
+    "Name": "Target Ledger",
+    "InternalName": "TargetLedger",
+    "AssemblyVersion": "1.0.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Roxyz0501/TargetLedger",
+    "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/TargetLedger/main/images/icon.png",
+    "Punchline": "See who targeted you, when, for how long and where.",
+    "Description": "Open /targetledger to see other players targeting you and search observed sessions by date, name, world or map. Keeps times and map coordinates on this PC. Distinguishes loss of visibility from a confirmed target change.",
+    "Tags": [
+      "target",
+      "history",
+      "map",
+      "ターゲット",
+      "履歴"
+    ],
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.0.0/TargetLedger-1.0.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.0.0/TargetLedger-1.0.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.0.0/TargetLedger-1.0.0.0.zip",
+    "RequiredPlugins": [],
+    "CreatedAt": 1797050010,
+    "LastUpdate": 1797050010,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "自分をターゲットした相手とワールド、開始・終了日時、継続時間、両地点のマップと双方のX・Y座標を記録します。/targetledger で現在の状況と履歴を確認でき、名前・ワールド・マップ・開始日で絞り込めます。"
   }
 ]
