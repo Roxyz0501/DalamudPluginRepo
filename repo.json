@@ -385,7 +385,7 @@
     "Author": "Roxyz0501",
     "Name": "Keybound Pilot",
     "InternalName": "KeyboundPilot",
-    "AssemblyVersion": "1.0.17.9",
+    "AssemblyVersion": "1.0.17.10",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "キーバウンド・ブロウラーの自動入力と指定回数の周回。",
@@ -399,14 +399,14 @@
     ],
     "RepoUrl": "https://github.com/Roxyz0501/KeyboundPilot",
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/KeyboundPilot/main/KeyboundPilot/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/KeyboundPilot/releases/download/v1.0.17.9/KeyboundPilot-1.0.17.9.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/KeyboundPilot/releases/download/v1.0.17.9/KeyboundPilot-1.0.17.9.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/KeyboundPilot/releases/download/v1.0.17.9/KeyboundPilot-1.0.17.9.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/KeyboundPilot/releases/download/v1.0.17.10/KeyboundPilot-1.0.17.10.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/KeyboundPilot/releases/download/v1.0.17.10/KeyboundPilot-1.0.17.10.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/KeyboundPilot/releases/download/v1.0.17.10/KeyboundPilot-1.0.17.10.zip",
     "RequiredPlugins": [],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1795401584,
-    "Changelog": "1.0.17.9: Added the shared Information tab for vnavmesh status and installation management."
+    "LastUpdate": 1797043840,
+    "Changelog": "1.0.17.10: Reduced CPU and memory use while paused, waiting for prompts and typing with multiple targets."
   },
   {
     "Author": "Roxyz0501",
