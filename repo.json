@@ -82,7 +82,7 @@
     "Author": "Roxyz0501",
     "Name": "BGMPlayer",
     "InternalName": "AetherRadio",
-    "AssemblyVersion": "1.2.1.0",
+    "AssemblyVersion": "1.2.2.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "ゲーム内のBGMを選んで再生できます。",
@@ -96,14 +96,14 @@
     ],
     "RepoUrl": "https://github.com/Roxyz0501/AetherRadio",
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/AetherRadio/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/AetherRadio/releases/download/v1.2.1.0/AetherRadio-1.2.1.0.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/AetherRadio/releases/download/v1.2.1.0/AetherRadio-1.2.1.0.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/AetherRadio/releases/download/v1.2.1.0/AetherRadio-1.2.1.0.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/AetherRadio/releases/download/v1.2.2.0/AetherRadio-1.2.2.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/AetherRadio/releases/download/v1.2.2.0/AetherRadio-1.2.2.0.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/AetherRadio/releases/download/v1.2.2.0/AetherRadio-1.2.2.0.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "RequiredPlugins": [],
-    "LastUpdate": 1795401481,
-    "Changelog": "共通の情報タブ実装を組み込み。外部プラグイン依存0件のため情報タブは非表示。既存の設定・言語設定・支援タブを維持。"
+    "LastUpdate": 1797043722,
+    "Changelog": "曲の絞り込みと長いマイリストの表示を軽くし、プレイヤーのメモリ使用を抑えました。連続で選曲したときに読み込みが終わらないことがある不具合を修正しました。"
   },
   {
     "Author": "Roxyz0501",
