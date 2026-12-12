@@ -109,7 +109,7 @@
     "Author": "Roxyz0501",
     "Name": "Retainer Listing Helper",
     "InternalName": "RetainerRecall",
-    "AssemblyVersion": "1.0.0.4",
+    "AssemblyVersion": "1.0.0.5",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "保存単価での連続出品と、出品アイテムの一括回収を補助",
@@ -124,14 +124,14 @@
       "連続出品",
       "出品回収"
     ],
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/RetainerRecall/releases/download/v1.0.0.4/RetainerRecall-1.0.0.4.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/RetainerRecall/releases/download/v1.0.0.4/RetainerRecall-1.0.0.4.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/RetainerRecall/releases/download/v1.0.0.4/RetainerRecall-1.0.0.4.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/RetainerRecall/releases/download/v1.0.0.5/RetainerRecall-1.0.0.5.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/RetainerRecall/releases/download/v1.0.0.5/RetainerRecall-1.0.0.5.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/RetainerRecall/releases/download/v1.0.0.5/RetainerRecall-1.0.0.5.zip",
     "RequiredPlugins": [],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1795401597,
-    "Changelog": "設定と言語設定の間に共通「情報」タブを追加。任意連携のMarketbuddyの用途・導入状態・有効状態を確認し、状態再確認、導入・管理画面、公式導入案内を開けます。7言語対応。"
+    "LastUpdate": 1797043820,
+    "Changelog": "待機中と連続出品・一括回収の結果待ちの負荷を軽減しました。連続出品のメニュー選択や入力中に販売リストを閉じた場合に、処理が停止したままになるよう修正しました。"
   },
   {
     "Author": "Roxyz0501",
