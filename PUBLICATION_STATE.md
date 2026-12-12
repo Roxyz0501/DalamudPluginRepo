@@ -1,3 +1,10 @@
+## 2026-12-12 — Bait Beacon 1.0.0.5 performance update
+
+- [Release](https://github.com/Roxyz0501/BaitBeacon/releases/tag/v1.0.0.5) and [ZIP](https://github.com/Roxyz0501/BaitBeacon/releases/download/v1.0.0.5/BaitBeacon-1.0.0.5.zip). Source d0cb2a89fabb34ffc6bb461b2533f5b349f63e01. ZIP 84,359 bytes. SHA-256 D0FB7DD99D4C4A2DC353C245554838560E2BD267802189C7B2A605FD38905016.
+- In 3,600 simulated frames at 60 Hz, closed-window lookups fell from 18,000 to 3,000 and expanded inventory container lookups from 504,000 to 14,400 with identical marker counts. Selection results and localized rows are reused when unchanged. The 100 ms fallback covers missed setup/show events.
+- 94 offline checks passed. Release build zero warnings/errors. Fifteen shared and protected file/region hashes unchanged. See [measurements](https://github.com/Roxyz0501/BaitBeacon/blob/d0cb2a89fabb34ffc6bb461b2533f5b349f63e01/VALIDATION.md). Live game UI, lifecycle timing and FPS unverified.
+- Public repository and icon HTTP 200, PNG type, package, manifest and anonymous download hash verified. Shared index 847fe1e5b2769b54cfc112d8fff924a9e2552b7a updated only BaitBeacon, preserving the other 18 entries. Pinned and normal main URLs matched the new entry.
+
 ## 2026-12-12 — Gil Beacon 1.0.0.6 visible listing optimization
 
 - Public preview [v1.0.0.6](https://github.com/Roxyz0501/GilBeacon/releases/tag/v1.0.0.6) and [ZIP](https://github.com/Roxyz0501/GilBeacon/releases/download/v1.0.0.6/GilBeacon-1.0.0.6.zip). Source/tag `a6aa224a2aabe41deb8d9aa24944fbdb9383feb5`. ZIP 327,342 bytes, eight allowlisted files, SHA-256 `81ad1aada3ad73fcaba29768fd9c363f19b6ce678b21a5b9af165f5864ebb96d`.
