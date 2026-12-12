@@ -414,7 +414,7 @@
     "InternalName": "ScreenshotSorter",
     "Punchline": "Separate normal-UI screenshots from Group Pose and hidden-UI shots.",
     "Description": "Moves FFXIV screenshots taken outside Group Pose with the game UI visible to a folder you choose. Group Pose and hidden-UI screenshots stay in their original folder. Configure with /screenshotsorter. Does not analyze image contents or sort existing files.",
-    "AssemblyVersion": "1.0.0.1",
+    "AssemblyVersion": "1.0.0.2",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/Roxyz0501/ScreenshotSorter",
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/ScreenshotSorter/main/ScreenshotSorter/images/icon.png",
@@ -424,14 +424,14 @@
       "utility"
     ],
     "ApplicableVersion": "any",
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/ScreenshotSorter/releases/download/v1.0.0.1/ScreenshotSorter-1.0.0.1.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/ScreenshotSorter/releases/download/v1.0.0.1/ScreenshotSorter-1.0.0.1.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/ScreenshotSorter/releases/download/v1.0.0.1/ScreenshotSorter-1.0.0.1.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/ScreenshotSorter/releases/download/v1.0.0.2/ScreenshotSorter-1.0.0.2.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/ScreenshotSorter/releases/download/v1.0.0.2/ScreenshotSorter-1.0.0.2.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/ScreenshotSorter/releases/download/v1.0.0.2/ScreenshotSorter-1.0.0.2.zip",
     "RequiredPlugins": [],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1795401493,
-    "Changelog": "共通の依存プラグイン案内に対応。Screenshot Sorterは外部プラグインを必要としないため「情報」タブは表示せず、設定・言語設定・支援の3タブを表示します。"
+    "LastUpdate": 1797043720,
+    "Changelog": "撮影待ちの負荷と振り分け時のメモリ使用量を削減しました。連続撮影で保存結果を特定できない場合は、直前の撮影条件で別の画像を移動せず、元の保存先に残します。"
   },
   {
     "Author": "Roxyz0501",
