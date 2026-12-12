@@ -347,14 +347,14 @@
     "RepoUrl": "https://github.com/Roxyz0501/GilBeacon",
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/GilBeacon/main/GilBeacon/images/icon.png",
     "RequiredPlugins": [],
-    "AssemblyVersion": "1.0.0.5",
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/GilBeacon/releases/download/v1.0.0.5/GilBeacon-1.0.0.5.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/GilBeacon/releases/download/v1.0.0.5/GilBeacon-1.0.0.5.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/GilBeacon/releases/download/v1.0.0.5/GilBeacon-1.0.0.5.zip",
+    "AssemblyVersion": "1.0.0.6",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/GilBeacon/releases/download/v1.0.0.6/GilBeacon-1.0.0.6.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/GilBeacon/releases/download/v1.0.0.6/GilBeacon-1.0.0.6.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/GilBeacon/releases/download/v1.0.0.6/GilBeacon-1.0.0.6.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1795401547,
-    "Changelog": "設定画面のタブ表示を整理しました。外部プラグインの追加導入は不要です。依存プラグインがないため情報タブは表示せず、設定・言語設定・支援の順で利用できます。"
+    "LastUpdate": 1797043570,
+    "Changelog": "出品一覧で画面に見える行だけを安い順に判定し、表示中の負荷を軽減しました。価格・個数・購入手数料・HQの状態が変わると、対象行のハイライトと利益総額をすぐに更新します。"
   },
   {
     "Author": "Roxyz0501",
