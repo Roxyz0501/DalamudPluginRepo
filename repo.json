@@ -512,28 +512,29 @@
     "Author": "Roxyz0501",
     "Name": "Target Ledger",
     "InternalName": "TargetLedger",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.0.2.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Roxyz0501/TargetLedger",
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/TargetLedger/main/images/icon.png",
     "Punchline": "See who targeted you, when, for how long and where.",
-    "Description": "Open /targetledger to see other players targeting you and search observed sessions by date, name, world or map. Keeps times and map coordinates on this PC. Distinguishes loss of visibility from a confirmed target change.",
+    "Description": "When another player targets you, click either position in the local chat notice to flag it on the map. Open /targetledger for history and notification settings. Optional Discord webhook notifications send new completed observations only.",
     "Tags": [
       "target",
       "history",
       "map",
+      "discord",
       "ターゲット",
       "履歴"
     ],
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.0.0/TargetLedger-1.0.0.0.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.0.0/TargetLedger-1.0.0.0.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.0.0/TargetLedger-1.0.0.0.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.2.0/TargetLedger-1.0.2.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.2.0/TargetLedger-1.0.2.0.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.2.0/TargetLedger-1.0.2.0.zip",
     "RequiredPlugins": [],
     "CreatedAt": 1797050010,
-    "LastUpdate": 1797050010,
+    "LastUpdate": 1797051179,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "自分をターゲットした相手とワールド、開始・終了日時、継続時間、両地点のマップと双方のX・Y座標を記録します。/targetledger で現在の状況と履歴を確認でき、名前・ワールド・マップ・開始日で絞り込めます。"
+    "Changelog": "ターゲットされた瞬間に相手の名前とワールドをチャット欄へ表示します。「相手」「自分」の座標をクリックすると、開始地点に地図フラッグを置けます。/targetledger の設定からチャット通知と、記録終了後のDiscord Webhook通知を別々に切り替えられます。"
   }
 ]
