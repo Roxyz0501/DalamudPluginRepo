@@ -538,5 +538,36 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "Changelog": "チャットとDiscordでターゲットの開始・終了を通知します。終了時は継続時間と終了理由を表示します。設定で開始時の自動撮影をオンにすると、履歴とターゲット中の一覧から画像を確認できます。撮影とDiscord通知の両方がオンの場合、開始通知に画像を添付します。"
+  },
+  {
+    "Author": "Roxyz0501",
+    "Name": "Chat Veil",
+    "InternalName": "ChatVeil",
+    "Punchline": "Read Dalamud and plugin chat in a separate, capture-excluded window.",
+    "Description": "Redirect identified Dalamud chat messages to a separate Windows log. Use /chatveil to toggle the log and /chatveil config for settings. Requires Windows 10 version 2004 or later in windowed or borderless mode. Some capture tools may ignore Windows exclusion.",
+    "AssemblyVersion": "1.0.0.0",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 1,
+    "LoadSync": true,
+    "LoadPriority": 1,
+    "RepoUrl": "https://github.com/Roxyz0501/ChatVeil",
+    "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/ChatVeil/main/ChatVeil/images/icon.png",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "chat",
+      "plugin",
+      "log",
+      "screenshot",
+      "utility"
+    ],
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/ChatVeil/releases/download/v1.0.0.0/ChatVeil-1.0.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/ChatVeil/releases/download/v1.0.0.0/ChatVeil-1.0.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/ChatVeil/releases/download/v1.0.0.0/ChatVeil-1.0.0.0.zip",
+    "RequiredPlugins": [],
+    "CreatedAt": 1797061160,
+    "LastUpdate": 1797061160,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "Dalamudやプラグインの通知を専用の別窓に移し、通常チャットでの重複表示を防ぎます。/chatveil で開閉し、/chatveil config で表示を設定できます。Windowsのキャプチャ除外に対応し、/chatveil hide で撮影前に隠せます。"
   }
 ]
