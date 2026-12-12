@@ -163,7 +163,7 @@
     "Author": "Roxyz0501",
     "Name": "Bait Beacon",
     "InternalName": "BaitBeacon",
-    "AssemblyVersion": "1.0.0.4",
+    "AssemblyVersion": "1.0.0.5",
     "Description": "Select a saved GatherBuddy Reborn Auto-Gather list and highlight its required fishing bait in supported inventory windows. Mooch routes and source fish bait are included, and spearfishing items are skipped. Overall and per-window highlighting switches. Reads the saved list without modifying it. Seven UI languages. In-game overlay placement is pending verification.",
     "Punchline": "Spot the bait you need for Auto-Gather.",
     "Tags": [
@@ -176,14 +176,14 @@
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/Roxyz0501/BaitBeacon",
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/BaitBeacon/main/BaitBeacon/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/BaitBeacon/releases/download/v1.0.0.4/BaitBeacon-1.0.0.4.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/BaitBeacon/releases/download/v1.0.0.4/BaitBeacon-1.0.0.4.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/BaitBeacon/releases/download/v1.0.0.4/BaitBeacon-1.0.0.4.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/BaitBeacon/releases/download/v1.0.0.5/BaitBeacon-1.0.0.5.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/BaitBeacon/releases/download/v1.0.0.5/BaitBeacon-1.0.0.5.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/BaitBeacon/releases/download/v1.0.0.5/BaitBeacon-1.0.0.5.zip",
     "RequiredPlugins": [],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1792906901,
-    "Changelog": "Fixes incomplete target/prerequisite bait detection, malformed list snapshot replacement, retainer pages 6/7, and glyph coverage for new list names. Consolidates inventory quantity scans. 81 offline checks passed; live-game rendering remains unverified."
+    "LastUpdate": 1797043647,
+    "Changelog": "Reduces work when inventory windows are closed. Reuses unchanged bait results and item names while keeping visible markers and quantities up to date."
   },
   {
     "Author": "Roxyz0501",
