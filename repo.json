@@ -486,7 +486,7 @@
     "Author": "Roxyz0501",
     "Name": "Presence Ledger",
     "InternalName": "PresenceLedger",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.0.0.1",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Roxyz0501/PresenceLedger",
@@ -499,13 +499,13 @@
       "linkshell",
       "notifications"
     ],
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/PresenceLedger/releases/download/v1.0.0.0/PresenceLedger-1.0.0.0.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/PresenceLedger/releases/download/v1.0.0.0/PresenceLedger-1.0.0.0.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/PresenceLedger/releases/download/v1.0.0.0/PresenceLedger-1.0.0.0.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/PresenceLedger/releases/download/v1.0.0.1/PresenceLedger-1.0.0.1.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/PresenceLedger/releases/download/v1.0.0.1/PresenceLedger-1.0.0.1.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/PresenceLedger/releases/download/v1.0.0.1/PresenceLedger-1.0.0.1.zip",
     "CreatedAt": 1795427115,
-    "LastUpdate": 1795427115,
+    "LastUpdate": 1797043942,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "FC・CWLS・LS・フレンドの入退場通知と、所属別の最終確認時刻を追加しました。"
+    "Changelog": "名簿の差分確認、複数所属時の通知の集約、確認履歴の表示とページ切り替えを軽量化しました。"
   }
 ]
