@@ -512,13 +512,13 @@
     "Author": "Roxyz0501",
     "Name": "Target Ledger",
     "InternalName": "TargetLedger",
-    "AssemblyVersion": "1.0.3.0",
+    "AssemblyVersion": "1.0.4.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Roxyz0501/TargetLedger",
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/TargetLedger/main/images/icon.png",
     "Punchline": "See who targeted you, when, for how long and where.",
-    "Description": "See who targets you in chat and optionally Discord. Click chat coordinates to flag the map. End notices include duration and reason. Open /targetledger for history and optional screenshot previews. With screenshots and Discord both enabled, start notices include the image.",
+    "Description": "See who targets you in chat and optionally Discord. Click chat coordinates to flag the map. End notices include duration and reason. Open /targetledger to review history, pause recording in combat duties or enable screenshots. With screenshots and Discord both enabled, start notices include the image.",
     "Tags": [
       "target",
       "history",
@@ -529,15 +529,15 @@
       "履歴",
       "スクリーンショット"
     ],
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.3.0/TargetLedger-1.0.3.0.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.3.0/TargetLedger-1.0.3.0.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.3.0/TargetLedger-1.0.3.0.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.4.0/TargetLedger-1.0.4.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.4.0/TargetLedger-1.0.4.0.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/TargetLedger/releases/download/v1.0.4.0/TargetLedger-1.0.4.0.zip",
     "RequiredPlugins": [],
     "CreatedAt": 1797050010,
-    "LastUpdate": 1797058987,
+    "LastUpdate": 1797089186,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "チャットとDiscordでターゲットの開始・終了を通知します。終了時は継続時間と終了理由を表示します。設定で開始時の自動撮影をオンにすると、履歴とターゲット中の一覧から画像を確認できます。撮影とDiscord通知の両方がオンの場合、開始通知に画像を添付します。"
+    "Changelog": "設定に「戦闘コンテンツ中は記録を一時停止する」を追加しました。オンにすると、ダンジョン・討伐戦・レイド・PvPなどで記録、チャットとDiscordの自動通知、撮影を停止し、退出後に自動で再開します。初期状態はオフです。"
   },
   {
     "Author": "Roxyz0501",
