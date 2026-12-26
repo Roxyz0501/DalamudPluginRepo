@@ -569,5 +569,42 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "Changelog": "ゲーム内のログに発言元を色分けして表示します。「発言元」で絞り込み、「最新へ」で新着の追従を再開できます。ゲーム内の撮影要求を検知すると一時的に非表示にします。外部ツールで撮影する場合は /chatveil hide で隠してください。"
+  },
+  {
+    "Author": "Roxyz0501",
+    "Name": "Seasonal Relay",
+    "InternalName": "SeasonalRelay",
+    "Punchline": "Run seasonal quests in order on selected AutoRetainer characters.",
+    "Description": "Choose an active seasonal event, select quests and order your characters with /seasonalrelay. Uses AutoRetainer for the roster, Questionable for single quests and Lifestream for character changes. Skips completed quests. Use /seasonalrelay stop to cancel the queue.",
+    "AssemblyVersion": "1.0.0.0",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 1,
+    "LoadSync": true,
+    "LoadPriority": 1,
+    "RepoUrl": "https://github.com/Roxyz0501/SeasonalRelay",
+    "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/SeasonalRelay/main/SeasonalRelay/images/icon.png",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "quest",
+      "seasonal",
+      "event",
+      "character",
+      "utility"
+    ],
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/SeasonalRelay/releases/download/v1.0.0.0/SeasonalRelay-1.0.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/SeasonalRelay/releases/download/v1.0.0.0/SeasonalRelay-1.0.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/SeasonalRelay/releases/download/v1.0.0.0/SeasonalRelay-1.0.0.0.zip",
+    "RequiredPlugins": [
+      "AutoRetainer",
+      "Questionable"
+    ],
+    "OptionalPlugins": [
+      "Lifestream"
+    ],
+    "CreatedAt": 1798276761,
+    "LastUpdate": 1798276761,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "/seasonalrelay で開催中のシーズナルクエストと AutoRetainer の登録キャラクターを選び、指定した順に実行できます。クエストの進行には Questionable、キャラクターの切り替えには Lifestream を使用します。クリア済みのクエストは自動で飛ばします。"
   }
 ]
