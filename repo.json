@@ -612,8 +612,8 @@
     "Name": "Fleet Presets",
     "InternalName": "FleetPresets",
     "Punchline": "Apply AutoRetainer submarine and retainer settings by slot across characters.",
-    "Description": "Choose saved AutoRetainer voyage, unlock and venture plans for each slot across characters. Use /fleetpresets to compare changes, exclude individual rows, apply and undo. Requires AutoRetainer.",
-    "AssemblyVersion": "1.1.0.0",
+    "Description": "Enter a submarine route like OJ to repeat it from the next departure, or choose saved voyage, unlock and venture plans by slot across characters. Use /fleetpresets to preview, apply and undo. Requires AutoRetainer.",
+    "AssemblyVersion": "1.2.0.0",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 1,
     "LoadSync": true,
@@ -628,18 +628,18 @@
       "voyage",
       "utility"
     ],
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/FleetPresets/releases/download/v1.1.0.0/FleetPresets-1.1.0.0.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/FleetPresets/releases/download/v1.1.0.0/FleetPresets-1.1.0.0.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/FleetPresets/releases/download/v1.1.0.0/FleetPresets-1.1.0.0.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/FleetPresets/releases/download/v1.2.0.0/FleetPresets-1.2.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/FleetPresets/releases/download/v1.2.0.0/FleetPresets-1.2.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/FleetPresets/releases/download/v1.2.0.0/FleetPresets-1.2.0.0.zip",
     "RequiredPlugins": [
       "AutoRetainer"
     ],
     "OptionalPlugins": [],
     "CreatedAt": 1798318448,
-    "LastUpdate": 1798319501,
+    "LastUpdate": 1798324506,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "AutoRetainer に登録済みの航路・開拓プランと探索プランを、選択したキャラクターの枠ごとに割り当てられます。変更前後のプラン名を確認でき、反映前にプランが編集・削除された場合は処理を止めます。"
+    "Changelog": "「潜水艦」の「次回から繰り返す航路」で、海を選び OJ などの航路を枠ごとに指定できます。全枠への一括指定にも対応。訪問順が一致する登録済みプランを再利用し、未登録の航路だけを一括反映時に追加します。"
   },
   {
     "Author": "Roxyz0501",
