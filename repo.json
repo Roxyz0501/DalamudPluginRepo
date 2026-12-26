@@ -612,8 +612,8 @@
     "Name": "Fleet Presets",
     "InternalName": "FleetPresets",
     "Punchline": "Apply AutoRetainer submarine and retainer settings by slot across characters.",
-    "Description": "Open /fleetpresets to choose AutoRetainer characters, set individual submarine or retainer slots, and review changes before applying. Includes an exploration and leveling preset and a one-step undo. Requires AutoRetainer.",
-    "AssemblyVersion": "1.0.0.0",
+    "Description": "Choose saved AutoRetainer voyage, unlock and venture plans for each slot across characters. Use /fleetpresets to compare changes, exclude individual rows, apply and undo. Requires AutoRetainer.",
+    "AssemblyVersion": "1.1.0.0",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 1,
     "LoadSync": true,
@@ -628,17 +628,17 @@
       "voyage",
       "utility"
     ],
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/FleetPresets/releases/download/v1.0.0.0/FleetPresets-1.0.0.0.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/FleetPresets/releases/download/v1.0.0.0/FleetPresets-1.0.0.0.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/FleetPresets/releases/download/v1.0.0.0/FleetPresets-1.0.0.0.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/FleetPresets/releases/download/v1.1.0.0/FleetPresets-1.1.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/FleetPresets/releases/download/v1.1.0.0/FleetPresets-1.1.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/FleetPresets/releases/download/v1.1.0.0/FleetPresets-1.1.0.0.zip",
     "RequiredPlugins": [
       "AutoRetainer"
     ],
     "OptionalPlugins": [],
     "CreatedAt": 1798318448,
-    "LastUpdate": 1798318448,
+    "LastUpdate": 1798319501,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "/fleetpresets で AutoRetainer の潜水艦とリテイナーを枠ごとに一括設定できます。1隻目を開拓優先、2〜4隻目をレベリング優先にするプリセット、変更前後の確認、個別除外、直前の変更の取り消しに対応しました。"
+    "Changelog": "AutoRetainer に登録済みの航路・開拓プランと探索プランを、選択したキャラクターの枠ごとに割り当てられます。変更前後のプラン名を確認でき、反映前にプランが編集・削除された場合は処理を止めます。"
   }
 ]
