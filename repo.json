@@ -640,5 +640,39 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "Changelog": "AutoRetainer に登録済みの航路・開拓プランと探索プランを、選択したキャラクターの枠ごとに割り当てられます。変更前後のプラン名を確認でき、反映前にプランが編集・削除された場合は処理を止めます。"
+  },
+  {
+    "Author": "Roxyz0501",
+    "Name": "Deep Delver",
+    "InternalName": "DeepDelver",
+    "Punchline": "Plan each Deep Dungeon set and track nearby threats, supplies and time.",
+    "Description": "Deep Dungeon HUD for Palace of the Dead, Heaven-on-High, Eureka Orthos and Pilgrim’s Traverse. Monitor time, casts and supplies, mark hazards, review boss tips and compare floor splits. Open /ddv for settings, guides and history. Local only, no automated actions.",
+    "AssemblyVersion": "1.0.0.0",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 1,
+    "LoadSync": true,
+    "LoadPriority": 1,
+    "RepoUrl": "https://github.com/Roxyz0501/DeepDelver",
+    "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/DeepDelver/main/DeepDelver/images/icon.png",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "deep dungeon",
+      "ディープダンジョン",
+      "PotD",
+      "HoH",
+      "Orthos",
+      "Pilgrim",
+      "HUD"
+    ],
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/DeepDelver/releases/download/v1.0.0.0/DeepDelver-1.0.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/DeepDelver/releases/download/v1.0.0.0/DeepDelver-1.0.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/DeepDelver/releases/download/v1.0.0.0/DeepDelver-1.0.0.0.zip",
+    "RequiredPlugins": [],
+    "OptionalPlugins": [],
+    "CreatedAt": 1798322278,
+    "LastUpdate": 1798322278,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "4種のディープダンジョンに対応。/ddv で探索パネルを開き、時間配分、敵の詠唱、周辺レーダー、転移先への経路、専用アイテムを確認できます。全50区間の攻略メモ、要注意敵の検索、挑戦履歴のタイム比較も利用できます。"
   }
 ]
