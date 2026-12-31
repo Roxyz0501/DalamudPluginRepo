@@ -109,11 +109,11 @@
     "Author": "Roxyz0501",
     "Name": "Retainer Listing Helper",
     "InternalName": "RetainerRecall",
-    "AssemblyVersion": "1.0.0.5",
+    "AssemblyVersion": "1.1.0.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "保存単価での連続出品と、出品アイテムの一括回収を補助",
-    "Description": "右Alt＋右クリックで、ログイン中に記憶した最終出品単価を使って同種アイテムを連続出品。所持品・アーマリーチェストの検索、NQ/HQ共通の価格履歴、Marketbuddyの数量設定参照、操作キー・ディレイ設定に対応。販売リスト左下のプレイヤー・リテイナー向け一括回収も利用できます。設定: /retainerlisting。実機検証待ち。",
+    "Punchline": "AutoRetainer巡回中の登録品の自動出品、手動の連続出品、一括回収",
+    "Description": "AutoRetainerの巡回中、プレイヤーの所持品にある登録品をMarketbuddyの値下げ設定で空き枠まで出品します。価格取得の再試行と、同一品を連続で出品するときの価格再利用に対応。右Alt＋右クリックによる記憶単価での連続出品と、リテイナー販売リストからの一括回収も利用できます。設定は /retainerlisting。",
     "RepoUrl": "https://github.com/Roxyz0501/RetainerRecall",
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/RetainerRecall/main/images/icon.png",
     "Tags": [
@@ -124,14 +124,14 @@
       "連続出品",
       "出品回収"
     ],
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/RetainerRecall/releases/download/v1.0.0.5/RetainerRecall-1.0.0.5.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/RetainerRecall/releases/download/v1.0.0.5/RetainerRecall-1.0.0.5.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/RetainerRecall/releases/download/v1.0.0.5/RetainerRecall-1.0.0.5.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/RetainerRecall/releases/download/v1.1.0.0/RetainerRecall-1.1.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/RetainerRecall/releases/download/v1.1.0.0/RetainerRecall-1.1.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/RetainerRecall/releases/download/v1.1.0.0/RetainerRecall-1.1.0.0.zip",
     "RequiredPlugins": [],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797043820,
-    "Changelog": "待機中と連続出品・一括回収の結果待ちの負荷を軽減しました。連続出品のメニュー選択や入力中に販売リストを閉じた場合に、処理が停止したままになるよう修正しました。"
+    "LastUpdate": 1798743507,
+    "Changelog": "AutoRetainerの巡回中、登録した所持品をMarketbuddyの値下げ設定で出品できます。満枠のリテイナーをスキップし、取得できない単価は最大3回照会します。同じ品目の連続出品は最初の単価を使います。"
   },
   {
     "Author": "Roxyz0501",
