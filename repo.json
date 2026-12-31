@@ -163,9 +163,9 @@
     "Author": "Roxyz0501",
     "Name": "Bait Beacon",
     "InternalName": "BaitBeacon",
-    "AssemblyVersion": "1.0.0.5",
-    "Description": "Select a saved GatherBuddy Reborn Auto-Gather list and highlight its required fishing bait in supported inventory windows. Mooch routes and source fish bait are included, and spearfishing items are skipped. Overall and per-window highlighting switches. Reads the saved list without modifying it. Seven UI languages. In-game overlay placement is pending verification.",
-    "Punchline": "Spot the bait you need for Auto-Gather.",
+    "AssemblyVersion": "1.0.0.6",
+    "Description": "できること　GatherBuddy Reborn の保存済み Auto-Gather リストから、泳がせ釣りの最初の餌も含めて必要な釣り餌を強調表示します。\n主な操作　「リスト」で「保存済みリスト」を選び、「ハイライトを有効にする」にチェックを入れて所持品を開きます。\n主なコマンド　/baitbeacon で Bait Beacon を開きます。\n\nFeatures — Highlight the bait needed for a saved GatherBuddy Reborn Auto-Gather list, including the starting bait for mooching.\nHow to use — On the Lists tab, choose a Saved list, check Enable highlighting, then open your inventory.\nCommands — /baitbeacon opens Bait Beacon.",
+    "Punchline": "必要な釣り餌を強調表示 / Highlight the bait you need.",
     "Tags": [
       "fishing",
       "gathering",
@@ -176,14 +176,14 @@
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/Roxyz0501/BaitBeacon",
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/BaitBeacon/main/BaitBeacon/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/BaitBeacon/releases/download/v1.0.0.5/BaitBeacon-1.0.0.5.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/BaitBeacon/releases/download/v1.0.0.5/BaitBeacon-1.0.0.5.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/BaitBeacon/releases/download/v1.0.0.5/BaitBeacon-1.0.0.5.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/BaitBeacon/releases/download/v1.0.0.6/BaitBeacon-1.0.0.6.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/BaitBeacon/releases/download/v1.0.0.6/BaitBeacon-1.0.0.6.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/BaitBeacon/releases/download/v1.0.0.6/BaitBeacon-1.0.0.6.zip",
     "RequiredPlugins": [],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797043647,
-    "Changelog": "Reduces work when inventory windows are closed. Reuses unchanged bait results and item names while keeping visible markers and quantities up to date."
+    "LastUpdate": 1798746747,
+    "Changelog": "7言語対応の「コマンド」タブで /baitbeacon をコピーできます。配布一覧に日英の使い方を追加しました。 / Copy /baitbeacon from the new Commands tab in seven languages. The listing now includes Japanese and English instructions."
   },
   {
     "Author": "Roxyz0501",
