@@ -679,8 +679,8 @@
     "Author": "Roxyz0501",
     "Name": "Retainer Counter",
     "InternalName": "RetainerCounter",
-    "AssemblyVersion": "1.0.0.0",
-    "Description": "Select stacks from four bags per character. Match the same item across characters with the selected quality or both NQ and HQ. Review quantities and NPC prices before selling. Requires AutoRetainer and a nearby summoning bell. Character switching also requires Lifestream. Open with /retainercounter.",
+    "AssemblyVersion": "1.0.0.1",
+    "Description": "できること　キャラクターごとのバッグから選んだ品を、リテイナー経由でNPC価格で一括売却できます。記録済みの全キャラクターから同じ品のNQ・HQをまとめて選べます。AutoRetainerが必要です。キャラクターの切り替えにはLifestreamも使用します。\n主な操作　各キャラクターを呼び鈴のそばに置き、「所持品」でバッグ内の品のアイコンを選びます。「売却内容を確認」で数量と見積額を確認し、「まとめてNPC売却」を押します。\n主なコマンド　/retainercounter で画面を開閉します。/retainercounter stop で一括売却を停止します。\n\nFeatures — Sell selected inventory stacks through a retainer at NPC prices. Select both NQ and HQ stacks of the same item across recorded characters. Requires AutoRetainer and, for character switching, Lifestream.\nHow to use — Park each character near a summoning bell. On the Inventory tab, select item icons in a bag. Choose Review sale to check quantities and estimated gil, then Sell batch to NPC.\nCommands — /retainercounter toggles the window. /retainercounter stop stops the batch sale.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Roxyz0501/RetainerCounter",
     "Tags": [
@@ -695,7 +695,7 @@
     "CanUnloadAsync": false,
     "LoadPriority": 1,
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/RetainerCounter/main/RetainerCounter/images/icon.png",
-    "Punchline": "Select inventory stacks across characters and sell them to a retainer for gil.",
+    "Punchline": "複数キャラの所持品をまとめてNPC売却 / Batch-sell items across characters at NPC prices.",
     "AcceptsFeedback": true,
     "RequiredPlugins": [
       "AutoRetainer"
@@ -703,13 +703,13 @@
     "OptionalPlugins": [
       "Lifestream"
     ],
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.0/RetainerCounter-1.0.0.0.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.0/RetainerCounter-1.0.0.0.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.0/RetainerCounter-1.0.0.0.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.1/RetainerCounter-1.0.0.1.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.1/RetainerCounter-1.0.0.1.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.1/RetainerCounter-1.0.0.1.zip",
     "CreatedAt": 1798742721,
-    "LastUpdate": 1798742721,
+    "LastUpdate": 1798746746,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "キャラクターごとのバッグからスタックを選び、リテイナーにNPC売却できます。同じアイテムを全キャラクターに追加し、NQ・HQを区別するか両方含めるかを選べます。"
+    "Changelog": "「コマンド」タブで画面の開閉と一括売却の停止を確認し、各行からコマンドをコピーできます。Dalamud一覧の紹介・使い方・コマンドを日英併記にしました。"
   }
 ]
