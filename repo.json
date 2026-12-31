@@ -437,8 +437,8 @@
     "Author": "Roxyz0501",
     "Name": "Vendor Compass",
     "InternalName": "VendorCompass",
-    "Punchline": "Find NPC vendors from an item’s context menu and travel to their shops.",
-    "Description": "Right-click an item to choose a vendor, mark the map, or travel via an unlocked aetheryte and walk using vnavmesh. Open with /vendorcompass.",
+    "Punchline": "販売NPCを探して移動 / Find and travel to NPC vendors.",
+    "Description": "できること　所持していないアイテムも販売NPCを探せます。自動移動にはvnavmeshが必要です。\n主な操作　アイテムを右クリックして「販売NPCを探す」を選びます。候補の「地図」で場所を確認し、「移動」で必要に応じて開放済みのエーテライトへテレポしてからNPCまで歩きます。\n主なコマンド　/vendorcompass でVendor Compassのウィンドウを開きます。\n\nFeatures — Find NPC vendors even for items you don’t own. Automatic travel requires vnavmesh.\nHow to use — Right-click an item and select Find vendors. Choose Map to see a location or Travel to walk to the vendor, teleporting to an unlocked aetheryte first if needed.\nCommands — /vendorcompass opens the Vendor Compass window.",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Tags": [
@@ -448,15 +448,15 @@
     ],
     "RepoUrl": "https://github.com/Roxyz0501/VendorCompass",
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/VendorCompass/main/VendorCompass/images/icon.png",
-    "AssemblyVersion": "1.0.0.2",
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/VendorCompass/releases/download/v1.0.0.2/VendorCompass-1.0.0.2.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/VendorCompass/releases/download/v1.0.0.2/VendorCompass-1.0.0.2.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/VendorCompass/releases/download/v1.0.0.2/VendorCompass-1.0.0.2.zip",
+    "AssemblyVersion": "1.0.0.3",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/VendorCompass/releases/download/v1.0.0.3/VendorCompass-1.0.0.3.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/VendorCompass/releases/download/v1.0.0.3/VendorCompass-1.0.0.3.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/VendorCompass/releases/download/v1.0.0.3/VendorCompass-1.0.0.3.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "RequiredPlugins": [],
-    "LastUpdate": 1797043900,
-    "Changelog": "販売NPCの検索と候補一覧の再表示を高速化しました。並び順に影響しないテレポ先の確認を省き、移動していないときやテレポ待機中の負荷を軽減しました。"
+    "LastUpdate": 1798747829,
+    "Changelog": "設定の右に「コマンド」タブを追加しました。/vendorcompass の説明を確認し、入力をコピーできます。プラグイン一覧の紹介と操作方法を日英併記にしました。"
   },
   {
     "Author": "Roxyz0501",
