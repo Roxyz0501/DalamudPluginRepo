@@ -462,25 +462,25 @@
     "Author": "Roxyz0501",
     "Name": "RoxyzsPortal",
     "InternalName": "RoxyzsPortal",
-    "AssemblyVersion": "1.1.0.3",
+    "AssemblyVersion": "1.2.0.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Roxyz0501/RoxyzsPortal",
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/RoxyzsPortal/main/images/icon.png",
-    "Punchline": "ロキシーの公開プラグインを一覧で確認し、導入・更新できます。",
-    "Description": "アイコン、説明、作成日、最終更新日、配布バージョンを一覧表示します。有効なプラグインの本体・設定画面を一覧から開けます。ダウンロード・更新は対象を選択したDalamudインストーラーで確定できます。 /roxyzsportal",
+    "Punchline": "Roxyz0501のプラグインを探して更新 / Browse and update plugins by Roxyz0501.",
+    "Description": "できること　Roxyz0501の公開プラグインの説明、作成日、最終更新日、更新の有無を一覧で確認できます。\n主な操作　「プラグイン」で行を選び、「ダウンロード」または「更新」を押してDalamudで確定します。有効なプラグインでは、対応する「開く」「設定」から各画面を開けます。\n主なコマンド　/roxyzsportal でプラグイン一覧を開きます。\n\nFeatures — Browse plugins by Roxyz0501, read descriptions, see when each plugin was created and last updated, and check for new versions.\nHow to use — Select a row in Plugins, choose Download or Update, then confirm in Dalamud. For enabled plugins, use Open or Settings when available.\nCommands — /roxyzsportal opens the plugin list.",
     "Tags": [
       "portal",
       "catalog",
       "plugins"
     ],
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/RoxyzsPortal/releases/download/v1.1.0.3/RoxyzsPortal-1.1.0.3.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/RoxyzsPortal/releases/download/v1.1.0.3/RoxyzsPortal-1.1.0.3.zip",
-    "LastUpdate": 1797043696,
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/RoxyzsPortal/releases/download/v1.2.0.0/RoxyzsPortal-1.2.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/RoxyzsPortal/releases/download/v1.2.0.0/RoxyzsPortal-1.2.0.0.zip",
+    "LastUpdate": 1798746752,
     "CreatedAt": 1795314889,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "一覧の取得・再表示・スクロールの負荷を軽減しました。同じアイコンを同時に読み込むと一部が表示されないことがある問題を修正しました。"
+    "Changelog": "「設定」の右に「コマンド」タブを追加しました。7言語で説明を確認し、/roxyzsportal をコピーできます。Dalamudの一覧に機能・操作・コマンドを日英併記しました。"
   },
   {
     "Author": "Roxyz0501",
