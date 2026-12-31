@@ -711,5 +711,39 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "Changelog": "「コマンド」タブで画面の開閉と一括売却の停止を確認し、各行からコマンドをコピーできます。Dalamud一覧の紹介・使い方・コマンドを日英併記にしました。"
+  },
+  {
+    "Author": "Roxyz0501",
+    "Name": "Chat Control",
+    "InternalName": "ChatControl",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "できること　導入済みプラグインのチャット設定候補を調べ、対応版のTeleporterで通常・エラーメッセージの表示を変更できます。未確認の候補は読み取り専用です。\n主な操作　「プラグイン」で名前を検索して行を開き、対応項目のチェックを切り替えます。「再精査」で候補を調べ直せます。\n主なコマンド　/chatcontrol で管理画面を開きます。\n\nFeatures — Find chat settings in installed plugins and toggle normal and error messages in the supported Teleporter build. Unverified candidates are read-only.\nHow to use — Search by name in Plugins, expand a row and toggle supported settings. Select Inspect again to rescan.\nCommands — /chatcontrol opens the Chat Control window.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Roxyz0501/ChatControl",
+    "Tags": [
+      "chat",
+      "settings",
+      "plugins"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/ChatControl/main/ChatControl/images/icon.png",
+    "Punchline": "プラグインのチャット設定を管理 / Manage plugin chat settings.",
+    "AcceptsFeedback": true,
+    "RequiredPlugins": [],
+    "OptionalPlugins": [
+      "TeleporterPlugin"
+    ],
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/ChatControl/releases/download/v1.0.0.0/ChatControl-1.0.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/ChatControl/releases/download/v1.0.0.0/ChatControl-1.0.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/ChatControl/releases/download/v1.0.0.0/ChatControl-1.0.0.0.zip",
+    "CreatedAt": 1798746772,
+    "LastUpdate": 1798746772,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "導入済みプラグインのチャット設定候補を自動精査し、対応版Teleporterの通常・エラーメッセージを切り替えられます。/chatcontrol で開きます。"
   }
 ]
