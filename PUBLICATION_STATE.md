@@ -1,3 +1,10 @@
+## 2027-01-01 — Keybound Pilot 1.0.17.11 command reference and bilingual listing
+
+- [Release](https://github.com/Roxyz0501/KeyboundPilot/releases/tag/v1.0.17.11) and [ZIP](https://github.com/Roxyz0501/KeyboundPilot/releases/download/v1.0.17.11/KeyboundPilot-1.0.17.11.zip). [Source](https://github.com/Roxyz0501/KeyboundPilot/commit/cdadfa88ccc480f18c8028d08c78eada0724aa0b) and [index](https://github.com/Roxyz0501/DalamudPluginRepo/commit/071e4dcd805f39550d34bc7c8e716637296645f2). Only the KeyboundPilot entry changed. Existing prerelease channel retained.
+- The Commands tab follows Settings and precedes Information, Language settings and Support. It lists `/keyboundpilot` and `/keyboundpilot stop`. All three shared sources match the templates byte for byte. The vnavmesh feature dependency and existing settings remain intact.
+- Clean Release build and 748 offline checks passed. Native ImGui verified seven languages, a stable command tab ID, one subcommand column, two localized rows and 14 isolated clipboard clicks. All 1,198 glyphs were present on four faces. No live gameplay or installer-window test.
+- Verified the public repository, icon, ZIP, DLL and download links. The source, packaged manifest and published index agree on the version, Punchline and Description. ZIP 263737 bytes, SHA-256 `cb0821b725aa867682df6056ef68a07dc7f4f3c7f3972fd17cef6e24d21034e1`.
+
 ## 2027-01-01 — Character Archive 1.10.0.0 command reference and bilingual listing
 
 - [Release](https://github.com/Roxyz0501/CharacterArchive/releases/tag/v1.10.0.0) and [ZIP](https://github.com/Roxyz0501/CharacterArchive/releases/download/v1.10.0.0/CharacterArchive-1.10.0.0.zip). Public tag and source `841832e5af3f1a203a6885d3188676e7a99376f6`. ZIP 127,029 bytes, SHA-256 `78B260C3A3523EC943F5F5A96CDB20CE84FC3A65EE4C50B027B487BD34966F91`. Public repository, PNG and anonymous ZIP HTTP 200. Four archive entries; downloaded hash matched.
