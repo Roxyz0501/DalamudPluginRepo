@@ -335,8 +335,8 @@
     "Author": "Roxyz0501",
     "Name": "Gil Beacon",
     "InternalName": "GilBeacon",
-    "Punchline": "Highlight profitable NPC resale listings, including purchase tax.",
-    "Description": "Highlight profitable market listings and show total NPC resale profit beside each row, including purchase tax and HQ value. Seven UI languages. /gilbeacon. Public preview: live-game row mapping, scrolling and sale totals remain unverified.",
+    "Punchline": "NPC売却で利益が出る出品を強調 / Highlight profitable NPC resales.",
+    "Description": "できること　購入手数料を含めてもNPCへの売却で利益が出る出品を緑色で示し、右側に利益総額を表示します。\n主な操作　マーケットボードでアイテムを選び、出品一覧を開きます。「設定」の「ハイライトを有効にする」で表示を切り替えます。\n主なコマンド　/gilbeacon で設定画面を開きます。\n\nFeatures — Green highlights mark listings you can sell to an NPC for a profit after purchase tax. The total profit for each stack appears on the right.\nHow to use — Select an item on the market board to view its listings. Toggle “Enable highlighting” in Settings to show or hide highlights.\nCommands — /gilbeacon opens the Gil Beacon settings window.",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Tags": [
@@ -347,14 +347,14 @@
     "RepoUrl": "https://github.com/Roxyz0501/GilBeacon",
     "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/GilBeacon/main/GilBeacon/images/icon.png",
     "RequiredPlugins": [],
-    "AssemblyVersion": "1.0.0.6",
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/GilBeacon/releases/download/v1.0.0.6/GilBeacon-1.0.0.6.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/GilBeacon/releases/download/v1.0.0.6/GilBeacon-1.0.0.6.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/GilBeacon/releases/download/v1.0.0.6/GilBeacon-1.0.0.6.zip",
+    "AssemblyVersion": "1.0.0.7",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/GilBeacon/releases/download/v1.0.0.7/GilBeacon-1.0.0.7.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/GilBeacon/releases/download/v1.0.0.7/GilBeacon-1.0.0.7.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/GilBeacon/releases/download/v1.0.0.7/GilBeacon-1.0.0.7.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797043570,
-    "Changelog": "出品一覧で画面に見える行だけを安い順に判定し、表示中の負荷を軽減しました。価格・個数・購入手数料・HQの状態が変わると、対象行のハイライトと利益総額をすぐに更新します。"
+    "LastUpdate": 1798746667,
+    "Changelog": "「設定」の右に「コマンド」タブを追加しました。/gilbeacon の説明を7言語で確認でき、右端の記号でコピーできます。プラグイン一覧の紹介と使い方を日英併記にしました。"
   },
   {
     "Author": "Roxyz0501",
