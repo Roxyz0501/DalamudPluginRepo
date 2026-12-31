@@ -674,5 +674,42 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "Changelog": "要注意敵に自分専用の番号を付け、頭上・レーダー・周辺一覧と対処法を対応づけました。ターゲットしなくても、敵名・距離・詠唱と対処のポイントが右上に表示されます。/ddv config の「要注意敵」で表示位置や件数を調整できます。"
+  },
+  {
+    "Author": "Roxyz0501",
+    "Name": "Retainer Counter",
+    "InternalName": "RetainerCounter",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Select stacks from four bags per character. Match the same item across characters with the selected quality or both NQ and HQ. Review quantities and NPC prices before selling. Requires AutoRetainer and a nearby summoning bell. Character switching also requires Lifestream. Open with /retainercounter.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Roxyz0501/RetainerCounter",
+    "Tags": [
+      "inventory",
+      "retainer",
+      "vendor",
+      "character"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 1,
+    "LoadSync": true,
+    "CanUnloadAsync": false,
+    "LoadPriority": 1,
+    "IconUrl": "https://raw.githubusercontent.com/Roxyz0501/RetainerCounter/main/RetainerCounter/images/icon.png",
+    "Punchline": "Select inventory stacks across characters and sell them to a retainer for gil.",
+    "AcceptsFeedback": true,
+    "RequiredPlugins": [
+      "AutoRetainer"
+    ],
+    "OptionalPlugins": [
+      "Lifestream"
+    ],
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.0/RetainerCounter-1.0.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.0/RetainerCounter-1.0.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.0/RetainerCounter-1.0.0.0.zip",
+    "CreatedAt": 1798742721,
+    "LastUpdate": 1798742721,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "キャラクターごとのバッグからスタックを選び、リテイナーにNPC売却できます。同じアイテムを全キャラクターに追加し、NQ・HQを区別するか両方含めるかを選べます。"
   }
 ]
