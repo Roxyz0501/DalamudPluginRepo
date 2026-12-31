@@ -1,3 +1,10 @@
+## 2027-01-01 — Gil Ledger 1.2.0.4 published
+
+- Public preview [v1.2.0.4](https://github.com/Roxyz0501/MarketLedger/releases/tag/v1.2.0.4) at `de6d3cbaa657eb396eaa41206387ea4fedb7afd7`. [ZIP](https://github.com/Roxyz0501/MarketLedger/releases/download/v1.2.0.4/MarketLedger-1.2.0.4.zip) 158,914 bytes, SHA-256 `51847185809258BE4EE722EFD46402EF53F91DB0D46BEEA94CD50766B51DD594`.
+- Added the shared Commands tab after Settings with seven-language descriptions for `/gilledger` and `/marketledger`. Both open the same window without subcommands. The three shared files exactly match the templates. No external dependencies are defined, so Information stays hidden.
+- [Validation](https://github.com/Roxyz0501/MarketLedger/blob/v1.2.0.4/VALIDATION.md) covered 4,754 offline checks including selector changes, tab order, glyphs and 14 exact copy results using an isolated clipboard callback. The Release rebuild had zero warnings and errors. The UI test host still emits MSB3246. Live-game operation and OS clipboard integration remain unverified.
+- Verified public repository, PNG, downloaded ZIP and SHA256SUMS. The Japanese and English Punchline and Description matched the tagged source, ZIP and distribution entry. [Index commit](https://github.com/Roxyz0501/DalamudPluginRepo/commit/25b3467520686c3c4cc54d16d37daccf1a95970d) changed only MarketLedger and preserved 24 other entries. Verified the pinned and normal main URLs and all three download links after CDN refresh.
+
 ## 2027-01-01 — BGMPlayer 1.2.3.0 command reference and bilingual listing
 
 - [Release](https://github.com/Roxyz0501/AetherRadio/releases/tag/v1.2.3.0) and [ZIP](https://github.com/Roxyz0501/AetherRadio/releases/download/v1.2.3.0/AetherRadio-1.2.3.0.zip). [Source](https://github.com/Roxyz0501/AetherRadio/commit/21768ca43ac7d1d67a4f266d0dac3bbdb00f59d1) and [shared index](https://github.com/Roxyz0501/DalamudPluginRepo/commit/e8ecbf8c85e9d99e53b3ee8f00a7c268ee3a5e53). Public prerelease, Dalamud API 15. Only AetherRadio changed in the shared index. All 24 other entries were preserved.
