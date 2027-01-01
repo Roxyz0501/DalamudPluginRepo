@@ -679,8 +679,8 @@
     "Author": "Roxyz0501",
     "Name": "Retainer Counter",
     "InternalName": "RetainerCounter",
-    "AssemblyVersion": "1.0.0.1",
-    "Description": "できること　キャラクターごとのバッグから選んだ品を、リテイナー経由でNPC価格で一括売却できます。記録済みの全キャラクターから同じ品のNQ・HQをまとめて選べます。AutoRetainerが必要です。キャラクターの切り替えにはLifestreamも使用します。\n主な操作　各キャラクターを呼び鈴のそばに置き、「所持品」でバッグ内の品のアイコンを選びます。「売却内容を確認」で数量と見積額を確認し、「まとめてNPC売却」を押します。\n主なコマンド　/retainercounter で画面を開閉します。/retainercounter stop で一括売却を停止します。\n\nFeatures — Sell selected inventory stacks through a retainer at NPC prices. Select both NQ and HQ stacks of the same item across recorded characters. Requires AutoRetainer and, for character switching, Lifestream.\nHow to use — Park each character near a summoning bell. On the Inventory tab, select item icons in a bag. Choose Review sale to check quantities and estimated gil, then Sell batch to NPC.\nCommands — /retainercounter toggles the window. /retainercounter stop stops the batch sale.",
+    "AssemblyVersion": "1.0.0.2",
+    "Description": "できること　キャラクターごとのバッグから選んだ品を、リテイナー経由でNPC価格で一括売却できます。記録済みの全キャラクターから同じ品のNQ・HQをまとめて選べます。AutoRetainerが必要です。キャラクターの切り替えにはLifestreamも使用します。\n主な操作　各キャラクターを呼び鈴のそばに置き、「所持品」でバッグ内の品のアイコンを選びます。タブ最上部の「開始」で数量と見積額を確認し、「まとめてNPC売却」で確定します。同じ場所で一時停止・再開・停止できます。\n主なコマンド　/retainercounter で画面を開閉します。/retainercounter stop で一括売却を停止します。\n\nFeatures — Sell selected inventory stacks through a retainer at NPC prices. Select both NQ and HQ stacks of the same item across recorded characters. Requires AutoRetainer and, for character switching, Lifestream.\nHow to use — Park each character near a summoning bell. On the Inventory tab, select item icons in a bag. Choose Start at the top of the tab to review quantities and estimated gil, then confirm with Sell batch to NPC. Use the same controls to pause, resume or stop.\nCommands — /retainercounter toggles the window. /retainercounter stop stops the batch sale.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Roxyz0501/RetainerCounter",
     "Tags": [
@@ -703,14 +703,14 @@
     "OptionalPlugins": [
       "Lifestream"
     ],
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.1/RetainerCounter-1.0.0.1.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.1/RetainerCounter-1.0.0.1.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.1/RetainerCounter-1.0.0.1.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.2/RetainerCounter-1.0.0.2.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.2/RetainerCounter-1.0.0.2.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/RetainerCounter/releases/download/v1.0.0.2/RetainerCounter-1.0.0.2.zip",
     "CreatedAt": 1798742721,
-    "LastUpdate": 1798746746,
+    "LastUpdate": 1798783745,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "「コマンド」タブで画面の開閉と一括売却の停止を確認し、各行からコマンドをコピーできます。Dalamud一覧の紹介・使い方・コマンドを日英併記にしました。"
+    "Changelog": "所持品タブ最上部に開始・一時停止／再開・停止を追加しました。選んだ品と進捗を保って続きを実行できます。"
   },
   {
     "Author": "Roxyz0501",
