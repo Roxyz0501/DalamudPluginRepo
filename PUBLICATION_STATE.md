@@ -1,3 +1,9 @@
+## 2027-01-02 — Seasonal Relay 1.0.1.1 inn login fix
+
+- [Source](https://github.com/Roxyz0501/SeasonalRelay/commit/93ff1608ed5b388506da7cb55de8756215cc5b5e), [Release](https://github.com/Roxyz0501/SeasonalRelay/releases/tag/v1.0.1.1) and [ZIP](https://github.com/Roxyz0501/SeasonalRelay/releases/download/v1.0.1.1/SeasonalRelay-1.0.1.1.zip) published at 13:34:15 JST. Local main, GitHub main and the tag agree. Anonymous repository, icon and ZIP returned HTTP 200. ZIP 159,685 bytes, SHA-256 `EE8DACAE1F6F0EEF4083670076F9F54D4132D02C722E8B714EEA895CDD03A142` matches the local package and the release asset digest.
+- Empty festival slots no longer indicate expiry during a character switch. Recent festival data is scoped to the current run, with a five-minute limit and fresh eligibility checks on each character. Live phase changes take priority. API 15, MIT, no new dependencies. Clean Release build, 4,353 offline checks, all three shared UI sources matched and four game languages checked for festival phase boundaries. No live gameplay test.
+- [Distribution update](https://github.com/Roxyz0501/DalamudPluginRepo/commit/6173bd23ef5f6c3ce1b04d8736a70bdfe1c86747) changed only SeasonalRelay and preserved 25 other entries. The tagged source, downloaded ZIP and public index agree on 1.0.1.1 and the bilingual listing. Verified all three ZIP links and dependency lists against the pinned revision, main and refs/heads/main.
+
 ## 2027-01-01 — Gil Ledger 1.2.0.4 published
 
 - Public preview [v1.2.0.4](https://github.com/Roxyz0501/MarketLedger/releases/tag/v1.2.0.4) at `de6d3cbaa657eb396eaa41206387ea4fedb7afd7`. [ZIP](https://github.com/Roxyz0501/MarketLedger/releases/download/v1.2.0.4/MarketLedger-1.2.0.4.zip) 158,914 bytes, SHA-256 `51847185809258BE4EE722EFD46402EF53F91DB0D46BEEA94CD50766B51DD594`.
