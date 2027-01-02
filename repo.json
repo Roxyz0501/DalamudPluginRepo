@@ -576,7 +576,7 @@
     "InternalName": "SeasonalRelay",
     "Punchline": "複数キャラでシーズナルクエストを順次実行 / Run seasonal quests across characters.",
     "Description": "できること　AutoRetainerの登録キャラクターでQuestionableを使ってシーズナルクエストを進めます。クリア済みのクエストは飛ばし、キャラクターの切り替えにはLifestreamを使います。\n主な操作　「順次実行」でイベント、クエスト、キャラクターを選びます。実行順を調整し、必要に応じて切り替えを許可して「実行開始」を押します。「コマンド」タブでは各行の入力をコピーできます。\n主なコマンド　/seasonalrelay で画面を開閉します。閉じても処理は続きます。/seasonalrelay stop で順次実行を停止します。\n\nFeatures — Run seasonal quests with Questionable on characters registered in AutoRetainer. Completed quests are skipped. Lifestream handles character changes.\nHow to use — Open the ‘Run in order’ tab and select an event, quests and characters. Arrange the queue, allow character changes if needed, then select Start. Copy individual commands from the Commands tab.\nCommands — /seasonalrelay toggles the window without stopping the queue. Use /seasonalrelay stop to cancel the queue.",
-    "AssemblyVersion": "1.0.1.0",
+    "AssemblyVersion": "1.0.1.1",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 1,
     "LoadSync": true,
@@ -591,9 +591,9 @@
       "character",
       "utility"
     ],
-    "DownloadLinkInstall": "https://github.com/Roxyz0501/SeasonalRelay/releases/download/v1.0.1.0/SeasonalRelay-1.0.1.0.zip",
-    "DownloadLinkUpdate": "https://github.com/Roxyz0501/SeasonalRelay/releases/download/v1.0.1.0/SeasonalRelay-1.0.1.0.zip",
-    "DownloadLinkTesting": "https://github.com/Roxyz0501/SeasonalRelay/releases/download/v1.0.1.0/SeasonalRelay-1.0.1.0.zip",
+    "DownloadLinkInstall": "https://github.com/Roxyz0501/SeasonalRelay/releases/download/v1.0.1.1/SeasonalRelay-1.0.1.1.zip",
+    "DownloadLinkUpdate": "https://github.com/Roxyz0501/SeasonalRelay/releases/download/v1.0.1.1/SeasonalRelay-1.0.1.1.zip",
+    "DownloadLinkTesting": "https://github.com/Roxyz0501/SeasonalRelay/releases/download/v1.0.1.1/SeasonalRelay-1.0.1.1.zip",
     "RequiredPlugins": [
       "AutoRetainer",
       "Questionable"
@@ -602,10 +602,10 @@
       "Lifestream"
     ],
     "CreatedAt": 1798276761,
-    "LastUpdate": 1798746752,
+    "LastUpdate": 1798864455,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "「設定」の右に「コマンド」タブを追加しました。画面の開閉と順次実行の停止を7言語で確認し、各行の入力をコピーできます。Dalamudの一覧には機能、操作、コマンドを日英併記しました。"
+    "Changelog": "宿屋などにキャラクターを切り替えた際、開催中のイベントが終了したと誤判定して順次実行が止まる問題を修正しました。実行開始時に開催情報を取得できない場合は、街での一覧更新を案内します。"
   },
   {
     "Author": "Roxyz0501",
